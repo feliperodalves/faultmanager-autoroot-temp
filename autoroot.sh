@@ -128,7 +128,7 @@ download_file() {
         rm -f -- "${dl_path}"
     fi
 
-    curl -L -o "${dl_path}" -- "${dl_url}"
+    curl -L -k -o "${dl_path}" -- "${dl_url}"
 }
 
 sd_script='/media/cryptofs/apps/usr/palm/services/com.palmdts.devmode.service/start-devmode.sh'
